@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pas-01",
+    "name": "Cinnamon Sugar Toast",
+    "category": "pastry",
+    "price": 18000,
+    "description": "Roti panggang mentega hangat dengan taburan gula kayu manis.",
+    "imageKey": "butter_croissant",
+    "supportsTemp": false,
+    "defaultTemp": "Regular",
+    "initialStock": 25
+  },
+  {
+    "id": "pas-02",
+    "name": "French Butter Croissant",
+    "category": "pastry",
+    "price": 24000,
+    "description": "Croissant berlapis renyah dipanggang setiap pagi dengan mentega fermentasi.",
+    "imageKey": "butter_croissant",
+    "supportsTemp": false,
+    "defaultTemp": "Regular",
+    "initialStock": 24
+  },
+  {
+    "id": "pas-03",
+    "name": "Pain au Chocolat",
+    "category": "pastry",
+    "price": 28000,
+    "description": "Pastry renyah berisikan dua batang cokelat hitam panggang di dalamnya.",
+    "imageKey": "butter_croissant",
+    "supportsTemp": false,
+    "defaultTemp": "Regular",
+    "initialStock": 20
+  },
+  {
+    "id": "pas-04",
+    "name": "Truffle Egg Brioche",
+    "category": "pastry",
+    "price": 45000,
+    "description": "Roti brioche lembut isi telur orak-arik creamy, keju cheddar, dan minyak truffle.",
+    "imageKey": "butter_croissant",
+    "supportsTemp": false,
+    "defaultTemp": "Regular",
+    "initialStock": 14
+  },
+  {
+    "id": "pas-05",
+    "name": "Sekopi Semata Morning Platter",
+    "category": "pastry",
+    "price": 50000,
+    "description": "Paket sarapan komplit butter croissant, smoked beef, telur panggang, dan selai buah.",
+    "imageKey": "butter_croissant",
+    "supportsTemp": false,
+    "defaultTemp": "Regular",
+    "initialStock": 12
+  }
+]

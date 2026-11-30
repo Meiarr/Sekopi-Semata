@@ -1,0 +1,8 @@
+{
+  "name": "Sekopi Semata — Mesin Kasir Coffee Shop",
+  "description": "Aplikasi web mesin kasir (POS) mode terang bergaya hangat artisanal untuk UMKM coffee shop Sekopi Semata dengan katalog menu terstruktur Rp 10.000 - Rp 50.000, kelola stok, pembayaran tunai & QRIS, dan cetak struk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

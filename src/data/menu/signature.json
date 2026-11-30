@@ -1,0 +1,57 @@
+[
+  {
+    "id": "sig-01",
+    "name": "Es Kopi Susu Gula Aren",
+    "category": "signature",
+    "price": 20000,
+    "description": "Menu terlaris Sekopi Semata dengan susu segar, espresso house blend, dan gula aren organik.",
+    "imageKey": "iced_aren_latte",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 50
+  },
+  {
+    "id": "sig-02",
+    "name": "Cappuccino Artisanal",
+    "category": "signature",
+    "price": 26000,
+    "description": "Espresso ganda berpadu microfoam susu lembut dengan sentuhan manis alami.",
+    "imageKey": "hot_cappuccino",
+    "supportsTemp": true,
+    "defaultTemp": "Hot",
+    "initialStock": 35
+  },
+  {
+    "id": "sig-03",
+    "name": "Caramel Macchiato",
+    "category": "signature",
+    "price": 32000,
+    "description": "Susu steamed, sirup vanila madagaskar, espresso, dan saus karamel panggang.",
+    "imageKey": "iced_aren_latte",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 28
+  },
+  {
+    "id": "sig-04",
+    "name": "Oat Butterscotch Latte",
+    "category": "signature",
+    "price": 38000,
+    "description": "Susu gandum creamy dengan saus butterscotch gurih dan espresso double shot.",
+    "imageKey": "hot_cappuccino",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 24
+  },
+  {
+    "id": "sig-05",
+    "name": "Affogato Espresso",
+    "category": "signature",
+    "price": 42000,
+    "description": "Es krim artisan vanila disiram espresso panas segar di atas meja.",
+    "imageKey": "hot_cappuccino",
+    "supportsTemp": false,
+    "defaultTemp": "Ice",
+    "initialStock": 18
+  }
+]

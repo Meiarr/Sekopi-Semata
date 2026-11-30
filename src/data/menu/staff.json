@@ -1,0 +1,50 @@
+[
+  {
+    "id": "stf-01",
+    "name": "Kopi Hitam Shift Pegawai",
+    "category": "staff",
+    "audience": "staff",
+    "price": 10000,
+    "description": "Racikan internal Americano panas/dingin khusus jatah pegawai & barista bertugas.",
+    "imageKey": "americano_espresso",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 40
+  },
+  {
+    "id": "stf-02",
+    "name": "Kopi Susu Barista (Staff)",
+    "category": "staff",
+    "audience": "staff",
+    "price": 12000,
+    "description": "Es kopi susu gula aren porsi khusus pegawai dengan harga internal kedai.",
+    "imageKey": "iced_aren_latte",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 40
+  },
+  {
+    "id": "stf-03",
+    "name": "Teh Tarik Dapur Staff",
+    "category": "staff",
+    "audience": "staff",
+    "price": 10000,
+    "description": "Minuman teh susu hangat atau dingin khusus istirahat tim kasir dan dapur.",
+    "imageKey": "iced_matcha",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 35
+  },
+  {
+    "id": "stf-04",
+    "name": "Roti Panggang Shift Pegawai",
+    "category": "staff",
+    "audience": "staff",
+    "price": 15000,
+    "description": "Paket roti panggang mentega dan cokelat khusus makan siang pegawai Sekopi Semata.",
+    "imageKey": "butter_croissant",
+    "supportsTemp": false,
+    "defaultTemp": "Regular",
+    "initialStock": 25
+  }
+]

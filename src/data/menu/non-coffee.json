@@ -1,0 +1,46 @@
+[
+  {
+    "id": "non-01",
+    "name": "Artisan Lemon Tea",
+    "category": "non-coffee",
+    "price": 15000,
+    "description": "Teh hitam seduh dingin dengan perasan jeruk lemon segar dan madu hutan.",
+    "imageKey": "iced_matcha",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 40
+  },
+  {
+    "id": "non-02",
+    "name": "Ceremonial Matcha Latte",
+    "category": "non-coffee",
+    "price": 30000,
+    "description": "Bubuk matcha grade seremonial dikocok chasen bersama susu segar pilihan.",
+    "imageKey": "iced_matcha",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 30
+  },
+  {
+    "id": "non-03",
+    "name": "Belgian Dark Chocolate",
+    "category": "non-coffee",
+    "price": 32000,
+    "description": "Cokelat hitam pekat 70% kakao dilelehkan bersama susu hangat atau dingin.",
+    "imageKey": "chocolate_berry",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 28
+  },
+  {
+    "id": "non-04",
+    "name": "Hojicha Oat Cream",
+    "category": "non-coffee",
+    "price": 36000,
+    "description": "Teh hijau panggang khas Kyoto dengan aroma kacang lembut dan susu oat.",
+    "imageKey": "iced_matcha",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 22
+  }
+]

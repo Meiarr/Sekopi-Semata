@@ -1,0 +1,46 @@
+[
+  {
+    "id": "esp-01",
+    "name": "Single Espresso",
+    "category": "espresso",
+    "price": 10000,
+    "description": "Ekstraksi shot arabika house blend beraroma karamel dan dark cocoa.",
+    "imageKey": "americano_espresso",
+    "supportsTemp": false,
+    "defaultTemp": "Hot",
+    "initialStock": 45
+  },
+  {
+    "id": "esp-02",
+    "name": "Classic Americano",
+    "category": "espresso",
+    "price": 18000,
+    "description": "Double shot espresso berpadu air mineral dingin atau panas yang bersih.",
+    "imageKey": "americano_espresso",
+    "supportsTemp": true,
+    "defaultTemp": "Ice",
+    "initialStock": 40
+  },
+  {
+    "id": "esp-03",
+    "name": "Long Black Gayo",
+    "category": "espresso",
+    "price": 22000,
+    "description": "Kopi hitam single origin Aceh Gayo dengan crema tebal dan body seimbang.",
+    "imageKey": "americano_espresso",
+    "supportsTemp": true,
+    "defaultTemp": "Hot",
+    "initialStock": 32
+  },
+  {
+    "id": "esp-04",
+    "name": "Manual Brew V60",
+    "category": "espresso",
+    "price": 28000,
+    "description": "Seduhan tetes tangan biji pilihan musiman dengan karakter floral dan citrus.",
+    "imageKey": "americano_espresso",
+    "supportsTemp": true,
+    "defaultTemp": "Hot",
+    "initialStock": 20
+  }
+]
